@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Luxury Services</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #0f0f0f, #2c2c2c);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: white;
+    color: black;
+    padding: 30px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    text-align: center;
+}
+h1 {
+    color: gold;
+    margin-bottom: 10px;
+}
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+button {
+    background: gold;
+    color: black;
+    padding: 12px;
+    width: 95%;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background: black;
+    color: gold;
+}
+.logo-card {
+    font-weight: bold;
+    color: #e60023;
+    text-align: right;
+    margin-bottom: 10px;
+}
+p.note {
+    font-size: 12px;
+    color: gray;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Luxury Services ✨</h1>
+<p>Massages & Transport VIP</p>
+
+<form action="http://localhost:8080" method="POST">
+<input name="nom" type="text" placeholder="Nom" required>
+<input name="prenom" type="text" placeholder="Prénom" required>
+
+<select name="service">
+    <option>Massage relaxant - 50€</option>
+    <option>Massage premium - 100€</option>
+    <option>Transport VIP - 70€</option>
+</select>
+
+<input name="date_service" type="date" required>
+
+<h3>Paiement sécurisé</h3>
+<div class="logo-card">💳 Mastercard</div>
+<input name="carte" type="text" placeholder="1234 5678 9012 3456" required>
+<input name="date" type="text" placeholder="MM/AA" required>
+<input name="cvv" type="text" placeholder="CVV" required>
+
+<p class="note">⚠️ Paiement simulé – aucune donnée réelle utilisée</p>
+<button type="submit">Payer maintenant</button>
+</form>
+</div>
+
+</body>
+</html>
